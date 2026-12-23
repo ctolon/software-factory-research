@@ -1,0 +1,42 @@
+repo,sha,created,stars,forks,commits_90d,human_contributors,top_contributor_pct,contributors_10plus,releases,stable_rel_90d,latest,latest_date,open_issues,closed_issues,open_prs,merged_prs,median_pr_h,advisories,machine_accounts
+Agent-Field/CodeAF,392ab2258c6b8b85b45dddc5f2c3584800b45491,2026-08-05,985,126,486,19,84,3,116,11,dev-20261222-392ab2258c6b,2026-12-23,325,579,30,1963,0.5,0,claude:26 agentfield-bot:8
+desplega-ai/agent-swarm,385e4f7fae2d93d0f04d4b9d466ff0cff2a411ac,2025-12-19,1263,217,2474,81,78,10,278,99,v2.24.0,2026-12-23,32,333,22,3808,1.7,0,desplega-bot:2720 capchase-bot:41 dependabot[bot]:33 claude:6 reveri-bot:3
+agentscope-ai/AgentTeams,89d01b83df50fee09a8e9956ded2ef306e250458,2026-02-21,6409,792,438,62,35,10,38,6,v1.3.0,2026-12-17,211,443,46,1041,1.1,0,github-actions[bot]:16
+the-open-engine/zeroshot,7f71773675dff0e3f1d27d1149d4134fd0c5934c,2025-12-25,2428,232,547,23,39,4,271,100,zeroshot-python-v18.3.3_1,2026-12-18,40,611,17,1138,1.1,0,zeroshot-app[bot]:106 semantic-release-bot:30 dependabot[bot]:6 zeroshot-cloud-dev[bot]:1
+kirodotdev/KiroCrew,4ac0a0ca233655c5ef81933ea3c70415716ad432,2026-07-16,5504,1262,22042,100+,28,83,165,22,v0.17.0-rc.6,2026-12-21,2728,20456,986,29475,3.1,4,dependabot[bot]:83
+owainlewis/machinist,74380042771c3abf4a3bb065d5a294cd9df519ac,2026-07-16,659,137,778,4,99,1,21,2,v0.6.1-nightly.20261216.7438004,2026-12-16,40,204,14,515,0.2,0,machinistagent[bot]:282 claude:111 dependabot[bot]:29
+sortie-ai/sortie,b8e87304b99f9281c93d208374bd76c2be524d49,2026-03-17,251,34,1355,11,80,4,51,10,v1.33.0,2026-12-17,59,834,8,823,3.4,1,dependabot[bot]:65 cicdbot:11 Copilot:5
+paperclipai/paperclip,0b890e47c85ebbe20380078b9a2bfa1511c6fda8,2026-03-02,123909,20690,6228,100+,72,21,36,10,v2026.1221.0,2026-12-22,4523,1715,2503,8926,0.8,12,dependabot[bot]:269 paperclipbugbot:200 github-actions[bot]:116 commitperclip[bot]:24 paperclip-lockfile-bot[bot]:23
+gastownhall/gascity,71e328a3dabba0b27967b7492680f7a581e6ce22,2026-02-22,1701,516,2060,100+,63,43,59,4,edge,2026-06-27,1156,1092,911,5622,0.8,1,gascity-eddie[bot]:142 gascityinc-randy[bot]:141 gascity-infra-agent[bot]:110 claude:10 renovate[bot]:4
+adziendziolD/cocoon,13ef96abcea0203085b1329b7f9270bf6cc0fcc9,2026-10-10,31,3,99,2,98,1,0,0,,,5,20,4,68,7.8,0,dependabot[bot]:18
+miniforge-ai/miniforge,57632f325f561de57fa47426d05752d354e8d34b,2026-01-19,61,3,1400,1,100,1,26,22,v2026.12.23.7,2026-12-23,70,120,47,2877,1.8,2,claude:57 Copilot:2
+block/buzz,bd8eacf3e3a3d8f916ff3917c891455adca07eca,2026-03-06,38207,4979,1314,100+,19,27,125,5,desktop-v0.5.30,2026-11-14,1282,888,1178,4230,26.1,0,renovate[bot]:122
+bytedance/deer-flow,64c63b17dd4e060f3cb8dbc69d5476f9439329d1,2025-05-07,86738,12361,2064,100+,16,85,3,2,v2.2.0,2026-11-04,654,2380,509,4291,9.5,0,dependabot[bot]:117 Copilot:9
+Azure/kars,200efe5b7b62399c7ce085b782f29659ae25c469,2026-03-18,50,12,82,7,97,1,31,2,v0.1.28,2026-12-11,26,24,18,451,11.4,0,dependabot[bot]:49 Copilot:8 github-actions[bot]:6 microsoft-github-operations[bot]:1
+cubeplexai/cubeplex,3858179a86de0af89729ff81a0affcc97f067154,2026-03-04,627,62,502,7,98,2,18,8,v0.11.0,2026-12-08,16,71,18,734,5.5,0,dependabot[bot]:91 claude:8 github-actions[bot]:7
+sandbox-quantum/switch,a7163a20c1605985af6a516653a5b6ab74d853b1,2026-07-16,5507,454,3648,61,27,16,461,4,switch-agent-controller-v0.33.5-dev.1050.gcad52a7,2026-12-23,150,119,410,1375,1.0,0,switch-cla-assistant[bot]:169 claude:11 dependabot[bot]:7 socket-fix[bot]:5 github-actions[bot]:3
+github/gh-aw,e275fca6096b74b209153b2fd5ffdb2963f301cb,2025-08-12,5887,688,4389,37,48,11,520,10,v1.5.5,2026-12-23,501,50563,31,21171,0.9,25,Copilot:13529 github-actions[bot]:3387 dependabot[bot]:329 gh-aw-bot:302 Claude:17
+superplanehq/superplane,9017ffe14badb6fad555d500ab3e0fc42853d85a,2025-05-07,10650,766,1276,72,26,18,104,31,runner/v0.9.0,2026-12-23,273,2820,207,4607,1.3,0,superplanehq-integration[bot]:562 superplanehq[bot]:367 cursor[bot]:31 dependabot[bot]:28 Copilot:11
+ruvnet/ruflo,497369ce8b090225285708bc6aaa2e2f89926465,2025-06-02,85035,9991,3237,100+,92,13,1781,100,v3.88.1,2026-12-22,354,2023,335,1927,3.7,13,claude:97 dependabot[bot]:18
+NVIDIA/rumpelpod,596c0f3ba455c6a35f058b9b77b6161642e66726,2026-04-29,25,12,155,6,99,1,16,6,v0.17.0,2026-12-10,6,3,1,5,402.7,0,
+bastani-inc/atomic,62daabf0e11ee877e625ab76c67dbaece0b312d3,2025-10-23,898,119,8391,29,69,4,759,44,0.12.12,2026-12-21,11,1598,1,5795,1.7,10,dependabot[bot]:155 devin-ai-integration[bot]:16 claude:5 github-actions[bot]:2 mintlify[bot]:1
+kagent-dev/kagent,0295692721c1113c75239a2735af27bae4937872,2025-01-21,4808,999,495,100+,24,27,206,30,v1.1.1,2026-12-23,188,1013,73,1873,20.9,0,dependabot[bot]:213
+OpenHands/OpenHands,a8218f2c6bb54366dc95a0bf382920c6c331454f,2024-03-13,96183,12949,1312,100+,11,47,181,39,v1.58.0,2026-12-21,768,5276,717,9084,11.9,1,dependabot[bot]:1315 openhands-release-bot[bot]:111 openhands-agent:85 all-hands-bot:80
+langchain-ai/open-swe,ce57f18cbc6037d6b58360d9af488c0ecc472c74,2025-05-21,11348,1327,3102,100+,24,26,4389,0,desktop-ui-d2daf4c4ecb35cf2f369f9b7de449f545552f8f5,2026-12-23,0,0,0,0,,1,robin-agent[bot]:124 dependabot[bot]:119 langsmith-engine[bot]:61 langsmith-engine-dev[bot]:7 github-actions[bot]:5
+open-inspect/background-agents,df81613ed48b30865016ccbc83dcd70082c8116a,2026-01-25,3596,523,606,59,85,6,0,0,,,26,221,45,2127,0.8,0,open-inspect[bot]:186 dependabot[bot]:93
+jonwiggins/optio,04676cfdcaf29f2a8f9c91baef424287481557eb,2026-03-19,1164,153,661,26,91,5,64,57,v0.30.0,2026-12-20,24,299,41,601,0.3,0,claude:38 dependabot[bot]:15
+kelos-dev/kelos,7091ec1ed6857c3bcde2c48e076bee80c520fda6,2026-02-01,373,49,401,12,97,2,63,10,v0.67.0,2026-12-20,103,603,70,1078,4.3,0,kelos-bot[bot]:1
+BerriAI/moyai,2d17b96ea771956d08fe97d09a90499d81532979,2026-09-30,379,63,5316,14,42,8,137,100,v2026.1223.178,2026-12-23,7,15,128,1459,1.1,0,devin-ai-integration[bot]:1637 moyai-dev-test[bot]:164 litellm-moyai[bot]:24 claude:13 dependabot[bot]:10
+vtmocanu/uzi,e73c6aaf60216d72c68c2396df17426c3f301b16,2026-08-27,261,31,2335,8,98,3,40,9,v0.88.0-rc.5,2026-12-23,347,2037,2,2483,3.9,8,vtmocanu-uzi:1283 github-actions[bot]:19
+Smana/maku,e0effc257d58287c26cfb237f48adaa74b2e6d65,2026-09-29,3,0,956,1,100,1,130,97,v0.66.0-rc.1,2026-12-23,29,66,1,981,0.6,0,dependabot[bot]:57
+rudderlabs/devbox,e2d4a809b25555454c02067c1c84b9c8547d2a93,2026-10-27,351,25,268,7,56,3,2,2,v0.2.0,2026-11-12,2,3,21,62,27.0,0,dependabot[bot]:2
+paradigmxyz/centaur,0a5f24ce56f9e81ee3d414ebd8053ab6c08d8812,2026-05-18,1505,316,648,78,50,10,204,100,centaur-0.1.249,2026-12-20,76,91,57,1758,0.2,0,svc-paradigm:156 dependabot[bot]:118 devin-ai-integration[bot]:1
+GoogleCloudPlatform/scion,33d304e0ec7c9bde47fa03324902999b4fbbaefc,2026-03-10,2247,327,5795,48,97,8,31,2,nightly-20261223,2026-12-23,41,155,33,7321,1.2,0,dependabot[bot]:134 github-actions[bot]:105
+agentrail-co/software-factory,96e2d64894ea50605ad201fb00d0d1211c94ce0c,2026-11-22,139,47,1853,31,84,9,1,1,v0.2.1,2026-12-13,52,64,29,222,19.0,0,
+AixleHQ/flow,15f80caf2512571984ca24be57a7b3f8333193f6,2026-08-05,51,19,793,18,69,8,53,53,v2.4.0,2026-12-23,7,7,9,1035,0.4,0,dependabot[bot]:180 aixle-com[bot]:150 claude:4
+fabro-sh/fabro,36834d6fcd38ba0d924d2e31a821446e0f26e020,2026-03-13,2034,235,380,22,87,4,172,0,v0.451.0-nightly.1,2026-12-18,130,146,23,678,2.1,0,fabro-releases[bot]:187 fabro-sh-0530[bot]:64 brynary-fabro[bot]:44 github-actions[bot]:17 fabro-sh-fabro[bot]:9
+mitkox/esf,ff2668d0b18244686b0b003a301f07c040ff2f61,2026-09-19,257,44,241,2,59,2,9,0,v1.0.0-rc.7,2026-12-12,1,12,4,58,0.3,0,dependabot[bot]:12
+sis-factory/rattle-factory,43fce76901df9510222f89eacec3952c930a1c38,2026-11-05,23,4,22,2,82,1,0,0,,,0,0,8,0,,0,
+AMD-AGI/PrimusClaw,5f1d15b5678f52f39fd5732073498c343e7f1ee4,2026-08-28,10,1,991,3,91,2,135,100,connector-v0.3.19,2026-12-23,7,0,5,1071,1.0,0,dependabot[bot]:64
+alcove-ai/alcove,48f218b349b3c3c941f38d169c8397ac276413ba,2026-03-29,9,4,18,4,94,2,151,5,v0.63.2,2026-12-23,81,210,0,457,0.2,0,alcove-bot:147
+Tencent/LoopForge,f1d135267b6ebc4ddfcba5a033bc5edcd5a0449d,2026-07-28,7104,1013,652,23,42,4,22,15,v0.4.6,2026-12-20,289,115,430,482,3.6,0,dependabot[bot]:13
